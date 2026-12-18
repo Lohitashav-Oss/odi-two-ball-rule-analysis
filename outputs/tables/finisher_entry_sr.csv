@@ -1,0 +1,9 @@
+definition,era,bucket,innings_count,batter_innings,balls_faced,runs,boundaries,dots,strike_rate,boundary_pct,dot_ball_pct
+first_10_balls_in_overs_35_50,Pre-Rule,Phase balls 1-10,771,3826,28871,24988,2549,14720,86.55,8.83,50.99
+first_10_balls_in_overs_35_50,Pre-Rule,Phase balls 11+,723,1996,29456,35437,4022,11314,120.3,13.65,38.41
+first_10_balls_in_overs_35_50,Post-Rule,Phase balls 1-10,301,1541,11433,10081,1005,5696,88.17,8.79,49.82
+first_10_balls_in_overs_35_50,Post-Rule,Phase balls 11+,285,787,11173,13251,1450,4225,118.6,12.98,37.81
+new_batter_entry_first_10_innings_balls,Pre-Rule,Innings balls 1-10 (new batter),724,2616,17332,13924,1320,9276,80.34,7.62,53.52
+new_batter_entry_first_10_innings_balls,Pre-Rule,Innings balls 11+ (set batter),766,2399,40995,46501,5251,16758,113.43,12.81,40.88
+new_batter_entry_first_10_innings_balls,Post-Rule,Innings balls 1-10 (new batter),283,1058,6861,5657,548,3610,82.45,7.99,52.62
+new_batter_entry_first_10_innings_balls,Post-Rule,Innings balls 11+ (set batter),300,945,15745,17675,1907,6311,112.26,12.11,40.08

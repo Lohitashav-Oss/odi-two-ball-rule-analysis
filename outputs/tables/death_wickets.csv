@@ -1,0 +1,9 @@
+era,bowling_style,innings_count,legal_balls,dismissals,bowled,lbw,caught,stumped,run out,other,bowled_pct,lbw_pct,caught_pct,stumped_pct,run_out_pct,other_pct,dismissals_per_100_balls,share_of_era_legal_balls_pct,share_of_era_dismissals_pct
+Pre-Rule,All,771,58128,2721,557,247,1658,52,206,1,20.47,9.08,60.93,1.91,7.57,0.04,4.681,100.0,100.0
+Pre-Rule,Pace,0,0,0,0,0,0,0,0,0,,,,,,,,0.0,0.0
+Pre-Rule,Spin,0,0,0,0,0,0,0,0,0,,,,,,,,0.0,0.0
+Pre-Rule,Unknown,771,58128,2721,557,247,1658,52,206,1,20.47,9.08,60.93,1.91,7.57,0.04,4.681,100.0,100.0
+Post-Rule,All,301,22546,1103,222,88,686,26,76,5,20.13,7.98,62.19,2.36,6.89,0.45,4.892,100.0,100.0
+Post-Rule,Pace,0,0,0,0,0,0,0,0,0,,,,,,,,0.0,0.0
+Post-Rule,Spin,0,0,0,0,0,0,0,0,0,,,,,,,,0.0,0.0
+Post-Rule,Unknown,301,22546,1103,222,88,686,26,76,5,20.13,7.98,62.19,2.36,6.89,0.45,4.892,100.0,100.0

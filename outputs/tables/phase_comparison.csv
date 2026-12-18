@@ -1,0 +1,7 @@
+era,phase,innings_count,legal_balls,runs,rpo,dot_ball_pct,boundary_pct,sixes_per_over,bowler_wickets,balls_per_bowler_wicket
+Pre-Rule,Powerplay,907,54248,43552,4.817,66.874,11.357,0.069,1368,39.655
+Pre-Rule,Middle,901,123646,100241,4.864,53.301,7.764,0.083,2703,45.744
+Pre-Rule,Death,771,58128,63711,6.576,43.244,11.22,0.204,2515,23.113
+Post-Rule,Powerplay,343,20497,16658,4.876,66.873,11.358,0.091,493,41.576
+Post-Rule,Middle,341,47305,38583,4.894,52.863,7.72,0.096,1011,46.79
+Post-Rule,Death,301,22546,24514,6.524,42.588,10.849,0.197,1027,21.953

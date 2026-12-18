@@ -1,0 +1,31 @@
+era,dimension,category,legal_balls,legal_balls_pct,dismissals,dismissals_pct,bowler_wickets,bowler_wickets_pct
+All,bowling_style,Pace,0,0.0,0,0.0,0.0,0.0
+All,bowling_style,Spin,0,0.0,0,0.0,0.0,0.0
+All,bowling_style,Unknown,80674,100.0,3824,100.0,3542.0,100.0
+All,bowling_style,Mapped (any),0,0.0,0,0.0,0.0,0.0
+All,bowling_style,Total,80674,100.0,3824,100.0,3542.0,100.0
+All,batting_hand,Right,0,0.0,0,0.0,,
+All,batting_hand,Left,0,0.0,0,0.0,,
+All,batting_hand,Unknown,80674,100.0,3824,100.0,,
+All,batting_hand,Mapped (any),0,0.0,0,0.0,,
+All,batting_hand,Total,80674,100.0,3824,100.0,,
+Pre-Rule,bowling_style,Pace,0,0.0,0,0.0,0.0,0.0
+Pre-Rule,bowling_style,Spin,0,0.0,0,0.0,0.0,0.0
+Pre-Rule,bowling_style,Unknown,58128,100.0,2721,100.0,2515.0,100.0
+Pre-Rule,bowling_style,Mapped (any),0,0.0,0,0.0,0.0,0.0
+Pre-Rule,bowling_style,Total,58128,100.0,2721,100.0,2515.0,100.0
+Pre-Rule,batting_hand,Right,0,0.0,0,0.0,,
+Pre-Rule,batting_hand,Left,0,0.0,0,0.0,,
+Pre-Rule,batting_hand,Unknown,58128,100.0,2721,100.0,,
+Pre-Rule,batting_hand,Mapped (any),0,0.0,0,0.0,,
+Pre-Rule,batting_hand,Total,58128,100.0,2721,100.0,,
+Post-Rule,bowling_style,Pace,0,0.0,0,0.0,0.0,0.0
+Post-Rule,bowling_style,Spin,0,0.0,0,0.0,0.0,0.0
+Post-Rule,bowling_style,Unknown,22546,100.0,1103,100.0,1027.0,100.0
+Post-Rule,bowling_style,Mapped (any),0,0.0,0,0.0,0.0,0.0
+Post-Rule,bowling_style,Total,22546,100.0,1103,100.0,1027.0,100.0
+Post-Rule,batting_hand,Right,0,0.0,0,0.0,,
+Post-Rule,batting_hand,Left,0,0.0,0,0.0,,
+Post-Rule,batting_hand,Unknown,22546,100.0,1103,100.0,,
+Post-Rule,batting_hand,Mapped (any),0,0.0,0,0.0,,
+Post-Rule,batting_hand,Total,22546,100.0,1103,100.0,,

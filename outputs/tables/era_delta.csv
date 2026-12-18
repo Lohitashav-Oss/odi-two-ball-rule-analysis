@@ -1,0 +1,4 @@
+quantity,pre_rule,post_rule,post_minus_pre,ci95_low,ci95_high,pre_innings,post_innings,pre_legal_balls,post_legal_balls,n_matches_pre,n_matches_post,note
+middle_rpo,4.864,4.894,0.03,-0.148,0.208,901,341,123646,47305,458,171,post_minus_pre with match-level bootstrap CI
+death_rpo,6.576,6.524,-0.052,-0.348,0.251,771,301,58128,22546,458,171,post_minus_pre with match-level bootstrap CI
+death_minus_middle_rpo,1.712,1.63,-0.082,-0.326,0.157,771,301,181774,69851,458,171,"DiD = (Post Death-Middle) - (Pre Death-Middle); CI = percentile bootstrap over matches (2000 resamples); descriptive, not causal"
