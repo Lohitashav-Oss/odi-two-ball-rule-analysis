@@ -14,4 +14,6 @@ Evaluating the impact of the ICC Men's ODI playing condition change (two new bal
 - `01_fetch_and_parse.py` — Downloads and parses Cricsheet ODI data
 - `02_analyze_and_plot.py` — Computes summary tables (`outputs/tables/`) and raw figures
 - `03_make_report_charts.py` — Generates presentation-grade dark-theme charts (`outputs/report_figures/`)
-- `04_late_death_conditions.py` - Adds Overs 35-41 vs. 42-50 and Subcontinent/innings condition splits (`outputs/tables/death_subphase_and_conditions.csv`, `outputs/report_figures/05_late_death_conditions_3.png`)
+- `04_death_dismissals.py` - Analyzes death-over dismissals (`04_death_dismissals.png`)
+- `05_late_death_conditions.py` - Splits Overs 35-41 vs. 42-50 and condition effects (`05_late_death_conditions_3.png`)
+```[cite: 1]
